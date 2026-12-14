@@ -1,0 +1,30 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/The-Efficiency-Paradox",
+  "default_branch_commit_before_reconciliation": "c454b1d266e7ced92fc2c0fd8a288690f2c18014",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "NVIDIA_Rubin_AI Review.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcab1012f99df23a22fefc01d120c7c3c870d5d6",
+      "size": 118548,
+      "url": "https://api.github.com/repos/nousentllc/The-Efficiency-Paradox/git/blobs/fcab1012f99df23a22fefc01d120c7c3c870d5d6",
+      "ref": "c454b1d266e7ced92fc2c0fd8a288690f2c18014",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "NVIDIA_Rubin_AI Review.tex",
+      "status": "not_rebuilt",
+      "reason": "! LaTeX Error: File `thmtools.sty' not found.",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
